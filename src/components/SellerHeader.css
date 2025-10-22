@@ -1,0 +1,16 @@
+.seller-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background-color: #007bff;
+  color: #fff;
+}
+
+.seller-header .logo {
+  cursor: pointer;
+}
+
+.seller-header h3 {
+  margin: 0;
+}

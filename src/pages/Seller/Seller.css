@@ -1,0 +1,27 @@
+.seller-container {
+  padding: 20px;
+}
+
+.seller-dashboard {
+  text-align: center;
+}
+
+.seller-actions {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.seller-actions button {
+  padding: 10px 20px;
+  background-color: #28a745;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+}
+
+.seller-actions button:hover {
+  background-color: #218838;
+}

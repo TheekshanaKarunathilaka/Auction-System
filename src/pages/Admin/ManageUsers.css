@@ -1,0 +1,61 @@
+.manage-users-container {
+  padding: 30px;
+  min-height: 100vh;
+  background-color: #f4f4f4;
+}
+
+.manage-users-container h2 {
+  margin-bottom: 20px;
+}
+
+.manage-users-container table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.manage-users-container th,
+.manage-users-container td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.manage-users-container th {
+  background-color: #007bff;
+  color: #fff;
+}
+
+.manage-users-container tr:hover {
+  background-color: #f1f1f1;
+}
+
+.manage-users-container button {
+  padding: 5px 10px;
+  border: none;
+  background-color: #28a745;
+  color: #fff;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.manage-users-container button:hover {
+  background-color: #218838;
+}
+
+.back-btn {
+  padding: 8px 15px;
+  margin-bottom: 15px;
+  background-color: #6c757d;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.back-btn:hover {
+  background-color: #5a6268;
+}
